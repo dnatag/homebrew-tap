@@ -1,11 +1,11 @@
 cask "code-tutor" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.3.3"
-  sha256 arm:          "828d065c7359bea3cff4ef30a0e9d544f916a58580abd0b71986fe5b1e8a2f3b",
-         intel:        "eb37f1f645ad640f477bdda841b205399ed4dbcb83e20d49fcef0517e7c01251",
-         arm64_linux:  "9d4014289ec8cfd0f5b0def20f3f3d10e6acfcfe5970848e296cf38cf03d5883",
-         x86_64_linux: "1a4fa76f47b3de697f5d4b000633ecdca7f6203e2512b47f66207745c5c60e36"
+  version "0.4.0"
+  sha256 arm:          "b7565a408d4579440fccccb60541d07903163d6b0e3b20c93d3f0e9d0e3ae247",
+         intel:        "2b88b18cd68ffe3c056a0da3ac5eed5d0ed52944d968cc7c3f7997a238bf2f79",
+         arm64_linux:  "c4af08486ea64c0353403e7cc609c8f85b0e2abc4af68844b029b801d6b71a1b",
+         x86_64_linux: "79253fd214d5cca6ef4e80e1628f9e3995fe0a1e05e8e895a63cbed5c1d66ec3"
 
   on_macos do
     url "https://github.com/dnatag/code-tutor/releases/download/v#{version}/code-tutor-macos-#{arch}.dmg"
