@@ -1,11 +1,11 @@
 cask "know-why" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.6.0"
-  sha256 arm:          "e023bc4540348ce5b8b7f7a1c3f78aa5a47d73dcca71def68ea3ea2243f092e6",
-         intel:        "3d72d20331e6fe8d0cabf4643dc33eac11b08a87a459cdf6f73378bf8b56a72d",
-         arm64_linux:  "c103121396d7d9885086c361602d8cdf260b18e22f45eebf91519945d708b41c",
-         x86_64_linux: "8c443a8f027dedc63aae1ffca2268376f54fd685e0c382547cda4daa25c1d6c6"
+  version "0.6.1"
+  sha256 arm:          "9e4c49a78bef958855fc6d22eeafeb7e04375e4f1fe1be684010d0e6f7b8755d",
+         intel:        "35e3cd8bde74e8c600bdb813f069de4ae5870dbbe4299184ff969e9771dbbf01",
+         arm64_linux:  "749d1740456091707fe712b50a21bb880f75442e954bd5ea36e5ffad3e5cdfc3",
+         x86_64_linux: "d2a59efe79ad1dd00c654063eb7ab03d97c31b7a5f1562c97126e879ed89f159"
 
   on_macos do
     url "https://github.com/dnatag/know-why/releases/download/v#{version}/know-why-macos-#{arch}.dmg"
@@ -30,7 +30,7 @@ cask "know-why" do
   desc "Short courses on the code your agents wrote"
   homepage "https://github.com/dnatag/know-why"
 
-  # Not the lessons in ~/.code-tutor and ~/.code-tutor-app: they can't be downloaded again.
+  # Not the lessons in ~/.know-why: they can't be downloaded again.
   zap trash: [
     "~/.local/share/io.github.dnatag.know-why",
     "~/Library/Caches/io.github.dnatag.know-why",
