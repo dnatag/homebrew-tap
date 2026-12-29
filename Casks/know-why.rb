@@ -1,11 +1,11 @@
 cask "know-why" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.6.1"
-  sha256 arm:          "9e4c49a78bef958855fc6d22eeafeb7e04375e4f1fe1be684010d0e6f7b8755d",
-         intel:        "35e3cd8bde74e8c600bdb813f069de4ae5870dbbe4299184ff969e9771dbbf01",
-         arm64_linux:  "749d1740456091707fe712b50a21bb880f75442e954bd5ea36e5ffad3e5cdfc3",
-         x86_64_linux: "d2a59efe79ad1dd00c654063eb7ab03d97c31b7a5f1562c97126e879ed89f159"
+  version "0.6.2"
+  sha256 arm:          "62198fa6727c8360e236ff127400ffe4280ba1449f46455cd0208b447b9a06f4",
+         intel:        "329a72de9ad735ea095a72f2354c335ef06ed35c61ce10d409b4a567faf92e5a",
+         arm64_linux:  "07dec41a434550ba461c624f13f2b19dc74865f7877098b9eaf17c45a5f445ff",
+         x86_64_linux: "5b409d65fafc4589ca788b5b0d660933d576fb9af166bf60a5006f99541bc6ae"
 
   on_macos do
     url "https://github.com/dnatag/know-why/releases/download/v#{version}/know-why-macos-#{arch}.dmg"
